@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore the inn, its rain-soaked yard, the ditch, and the mill in The Traveler NES.">
+<title>The Traveler NES</title>
+<link rel="stylesheet" href="game.css">
+  <script src="mill.js" defer></script>
+  <script src="mill-entry.js" defer></script>
+  <script src="mill-grain.js" defer></script>
+  <script src="mill-press.js" defer></script>
+  <script src="mill-vault.js" defer></script>
+  <script src="mill-storage.js" defer></script>
+  <script src="mill-sluice.js" defer></script>
+<script src="game.js" defer></script>
+</head>
+<body>
+<main class="console">
+  <header class="masthead">
+    <h1>The Traveler <span>NES</span></h1>
+    <div class="settings">
+      <button id="screen-lock" type="button" aria-pressed="false">Lock screen <span class="lock-track" aria-hidden="true"></span></button>
+      <button id="sound" type="button" aria-pressed="true">Sound on</button>
+    </div>
+  </header>
+  <div class="screen">
+    <canvas id="game" width="256" height="240" aria-label="The Traveler NES. Press Z or A to start. Explore with the D-pad and interact with A."></canvas>
+    <p class="visually-hidden" id="status" role="status"></p>
+  </div>
+  <section class="controller" aria-label="Game controls">
+    <div class="dpad-touch">
+      <div class="dpad" aria-label="Directional pad">
+        <button type="button" data-dir="up" aria-label="Move up">▴</button>
+        <button type="button" data-dir="left" aria-label="Move left">◂</button>
+        <span class="pivot" aria-hidden="true"></span>
+        <button type="button" data-dir="right" aria-label="Move right">▸</button>
+        <button type="button" data-dir="down" aria-label="Move down">▾</button>
+      </div>
+    </div>
+    <div class="system">
+      <button type="button" data-action="select" aria-label="Select, inventory"><i aria-hidden="true"></i>SELECT</button>
+      <button type="button" data-action="start" aria-label="Start, pause"><i aria-hidden="true"></i>START</button>
+    </div>
+    <div class="actions">
+      <button type="button" data-action="b" aria-label="B, jump or back">B</button>
+      <button type="button" data-action="a" aria-label="A, interact or attack">A</button>
+    </div>
+  </section>
+  <p class="keys">Arrow keys to move · Z for A · X for B · Shift for Select · Enter for Start</p>
+</main>
+</body>
+</html>
